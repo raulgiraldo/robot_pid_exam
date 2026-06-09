@@ -1,0 +1,13 @@
+# Target labels
+ xrceagent
+# Source files and their labels
+/home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/CMakeFiles/xrceagent
+/home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/CMakeFiles/xrceagent.rule
+/home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/CMakeFiles/xrceagent-complete.rule
+/home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-stamp/xrceagent-build.rule
+/home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-stamp/xrceagent-configure.rule
+/home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-stamp/xrceagent-download.rule
+/home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-stamp/xrceagent-install.rule
+/home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-stamp/xrceagent-mkdir.rule
+/home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-stamp/xrceagent-patch.rule
+/home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-stamp/xrceagent-update.rule

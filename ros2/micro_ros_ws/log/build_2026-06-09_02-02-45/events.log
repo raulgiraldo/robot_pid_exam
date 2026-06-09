@@ -1,0 +1,1589 @@
+[0.000000] (-) TimerEvent: {}
+[0.000150] (micro_ros_agent) JobQueued: {'identifier': 'micro_ros_agent', 'dependencies': OrderedDict()}
+[0.000188] (micro_ros_agent) JobStarted: {'identifier': 'micro_ros_agent'}
+[0.007097] (micro_ros_agent) JobProgress: {'identifier': 'micro_ros_agent', 'progress': 'cmake'}
+[0.007439] (micro_ros_agent) Command: {'cmd': ['/usr/bin/cmake', '/home/raul/robot_pid_exam/ros2/micro_ros_ws/src/micro-ROS-Agent/micro_ros_agent', '-DCMAKE_INSTALL_PREFIX=/home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent'], 'cwd': '/home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'raul', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/raul', 'OLDPWD': '/home/raul/robot_pid_exam/ros2/micro_ros_ws/src/micro-ROS-Agent', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '2248', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'raul', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'raul', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/raul-Dell-G15-5530:@/tmp/.ICE-unix/2059,unix/raul-Dell-G15-5530:/tmp/.ICE-unix/2059', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/9505c056_8ada_48a8_ae5f_fb3e436b93c0', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.96', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/home/raul/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.055832] (micro_ros_agent) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.065429] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.099653] (-) TimerEvent: {}
+[0.166666] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.173196] (micro_ros_agent) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.173400] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.173515] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.199753] (-) TimerEvent: {}
+[0.220992] (micro_ros_agent) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[0.234177] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.299865] (-) TimerEvent: {}
+[0.347932] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.356977] (micro_ros_agent) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.357129] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.357341] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.377329] (micro_ros_agent) StdoutLine: {'line': b'-- Configuring done (0.4s)\n'}
+[0.379083] (micro_ros_agent) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[0.379682] (micro_ros_agent) StdoutLine: {'line': b'-- Build files have been written to: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent\n'}
+[0.382981] (micro_ros_agent) CommandEnded: {'returncode': 0}
+[0.383269] (micro_ros_agent) JobProgress: {'identifier': 'micro_ros_agent', 'progress': 'build'}
+[0.383420] (micro_ros_agent) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent', '--', '-j20', '-l20'], 'cwd': '/home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'raul', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/raul', 'OLDPWD': '/home/raul/robot_pid_exam/ros2/micro_ros_ws/src/micro-ROS-Agent', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '2248', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'raul', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'raul', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/raul-Dell-G15-5530:@/tmp/.ICE-unix/2059,unix/raul-Dell-G15-5530:/tmp/.ICE-unix/2059', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/9505c056_8ada_48a8_ae5f_fb3e436b93c0', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.96', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/home/raul/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.399945] (-) TimerEvent: {}
+[0.427655] (micro_ros_agent) StdoutLine: {'line': b"[  6%] \x1b[34m\x1b[1mCreating directories for 'xrceagent'\x1b[0m\n"}
+[0.454962] (micro_ros_agent) StdoutLine: {'line': b"[ 12%] \x1b[34m\x1b[1mPerforming download step (git clone) for 'xrceagent'\x1b[0m\n"}
+[0.474830] (micro_ros_agent) StderrLine: {'line': b"Cloning into 'xrceagent'...\n"}
+[0.500070] (-) TimerEvent: {}
+[0.600550] (-) TimerEvent: {}
+[0.701062] (-) TimerEvent: {}
+[0.801601] (-) TimerEvent: {}
+[0.902222] (-) TimerEvent: {}
+[1.002690] (-) TimerEvent: {}
+[1.103074] (-) TimerEvent: {}
+[1.203757] (-) TimerEvent: {}
+[1.304345] (-) TimerEvent: {}
+[1.404933] (-) TimerEvent: {}
+[1.505569] (-) TimerEvent: {}
+[1.606011] (-) TimerEvent: {}
+[1.706475] (-) TimerEvent: {}
+[1.806949] (-) TimerEvent: {}
+[1.907478] (-) TimerEvent: {}
+[2.007833] (-) TimerEvent: {}
+[2.108308] (-) TimerEvent: {}
+[2.208668] (-) TimerEvent: {}
+[2.309186] (-) TimerEvent: {}
+[2.409728] (-) TimerEvent: {}
+[2.510232] (-) TimerEvent: {}
+[2.610773] (-) TimerEvent: {}
+[2.711315] (-) TimerEvent: {}
+[2.811726] (-) TimerEvent: {}
+[2.912158] (-) TimerEvent: {}
+[3.012646] (-) TimerEvent: {}
+[3.113079] (-) TimerEvent: {}
+[3.213591] (-) TimerEvent: {}
+[3.314177] (-) TimerEvent: {}
+[3.414710] (-) TimerEvent: {}
+[3.515338] (-) TimerEvent: {}
+[3.615813] (-) TimerEvent: {}
+[3.716297] (-) TimerEvent: {}
+[3.816721] (-) TimerEvent: {}
+[3.917266] (-) TimerEvent: {}
+[4.017664] (-) TimerEvent: {}
+[4.118087] (-) TimerEvent: {}
+[4.218602] (-) TimerEvent: {}
+[4.319136] (-) TimerEvent: {}
+[4.419713] (-) TimerEvent: {}
+[4.520120] (-) TimerEvent: {}
+[4.620523] (-) TimerEvent: {}
+[4.721056] (-) TimerEvent: {}
+[4.821519] (-) TimerEvent: {}
+[4.921999] (-) TimerEvent: {}
+[5.022442] (-) TimerEvent: {}
+[5.122885] (-) TimerEvent: {}
+[5.223363] (-) TimerEvent: {}
+[5.323855] (-) TimerEvent: {}
+[5.424265] (-) TimerEvent: {}
+[5.524680] (-) TimerEvent: {}
+[5.625048] (-) TimerEvent: {}
+[5.725348] (-) TimerEvent: {}
+[5.825775] (-) TimerEvent: {}
+[5.926235] (-) TimerEvent: {}
+[6.026688] (-) TimerEvent: {}
+[6.127041] (-) TimerEvent: {}
+[6.227607] (-) TimerEvent: {}
+[6.328198] (-) TimerEvent: {}
+[6.428717] (-) TimerEvent: {}
+[6.529256] (-) TimerEvent: {}
+[6.629712] (-) TimerEvent: {}
+[6.730202] (-) TimerEvent: {}
+[6.830597] (-) TimerEvent: {}
+[6.930991] (-) TimerEvent: {}
+[7.031386] (-) TimerEvent: {}
+[7.132074] (-) TimerEvent: {}
+[7.232391] (-) TimerEvent: {}
+[7.332765] (-) TimerEvent: {}
+[7.433116] (-) TimerEvent: {}
+[7.533696] (-) TimerEvent: {}
+[7.634228] (-) TimerEvent: {}
+[7.734656] (-) TimerEvent: {}
+[7.835059] (-) TimerEvent: {}
+[7.935582] (-) TimerEvent: {}
+[8.035994] (-) TimerEvent: {}
+[8.136418] (-) TimerEvent: {}
+[8.236874] (-) TimerEvent: {}
+[8.337242] (-) TimerEvent: {}
+[8.437731] (-) TimerEvent: {}
+[8.538263] (-) TimerEvent: {}
+[8.638797] (-) TimerEvent: {}
+[8.739295] (-) TimerEvent: {}
+[8.840125] (-) TimerEvent: {}
+[8.940696] (-) TimerEvent: {}
+[9.041241] (-) TimerEvent: {}
+[9.141720] (-) TimerEvent: {}
+[9.242217] (-) TimerEvent: {}
+[9.342723] (-) TimerEvent: {}
+[9.443311] (-) TimerEvent: {}
+[9.543900] (-) TimerEvent: {}
+[9.644430] (-) TimerEvent: {}
+[9.744825] (-) TimerEvent: {}
+[9.845361] (-) TimerEvent: {}
+[9.945871] (-) TimerEvent: {}
+[10.046463] (-) TimerEvent: {}
+[10.147022] (-) TimerEvent: {}
+[10.247564] (-) TimerEvent: {}
+[10.347989] (-) TimerEvent: {}
+[10.448604] (-) TimerEvent: {}
+[10.549204] (-) TimerEvent: {}
+[10.649837] (-) TimerEvent: {}
+[10.750469] (-) TimerEvent: {}
+[10.851003] (-) TimerEvent: {}
+[10.951447] (-) TimerEvent: {}
+[11.051786] (-) TimerEvent: {}
+[11.152230] (-) TimerEvent: {}
+[11.252696] (-) TimerEvent: {}
+[11.353066] (-) TimerEvent: {}
+[11.453636] (-) TimerEvent: {}
+[11.554188] (-) TimerEvent: {}
+[11.654748] (-) TimerEvent: {}
+[11.755195] (-) TimerEvent: {}
+[11.855604] (-) TimerEvent: {}
+[11.956050] (-) TimerEvent: {}
+[12.056605] (-) TimerEvent: {}
+[12.156991] (-) TimerEvent: {}
+[12.257412] (-) TimerEvent: {}
+[12.357688] (-) TimerEvent: {}
+[12.458153] (-) TimerEvent: {}
+[12.558684] (-) TimerEvent: {}
+[12.659120] (-) TimerEvent: {}
+[12.759644] (-) TimerEvent: {}
+[12.860102] (-) TimerEvent: {}
+[12.960674] (-) TimerEvent: {}
+[13.061193] (-) TimerEvent: {}
+[13.161761] (-) TimerEvent: {}
+[13.262304] (-) TimerEvent: {}
+[13.362842] (-) TimerEvent: {}
+[13.463233] (-) TimerEvent: {}
+[13.563695] (-) TimerEvent: {}
+[13.664161] (-) TimerEvent: {}
+[13.764591] (-) TimerEvent: {}
+[13.864927] (-) TimerEvent: {}
+[13.965358] (-) TimerEvent: {}
+[14.065744] (-) TimerEvent: {}
+[14.166171] (-) TimerEvent: {}
+[14.266655] (-) TimerEvent: {}
+[14.366993] (-) TimerEvent: {}
+[14.467452] (-) TimerEvent: {}
+[14.567752] (-) TimerEvent: {}
+[14.668075] (-) TimerEvent: {}
+[14.768572] (-) TimerEvent: {}
+[14.869034] (-) TimerEvent: {}
+[14.969538] (-) TimerEvent: {}
+[15.070116] (-) TimerEvent: {}
+[15.170720] (-) TimerEvent: {}
+[15.271183] (-) TimerEvent: {}
+[15.371714] (-) TimerEvent: {}
+[15.472215] (-) TimerEvent: {}
+[15.572708] (-) TimerEvent: {}
+[15.673139] (-) TimerEvent: {}
+[15.773672] (-) TimerEvent: {}
+[15.874089] (-) TimerEvent: {}
+[15.974644] (-) TimerEvent: {}
+[16.075058] (-) TimerEvent: {}
+[16.175554] (-) TimerEvent: {}
+[16.275980] (-) TimerEvent: {}
+[16.376629] (-) TimerEvent: {}
+[16.477256] (-) TimerEvent: {}
+[16.577900] (-) TimerEvent: {}
+[16.678333] (-) TimerEvent: {}
+[16.746290] (micro_ros_agent) StderrLine: {'line': b'HEAD is now at 7362281 Release v2.4.3\n'}
+[16.778522] (-) TimerEvent: {}
+[16.811262] (micro_ros_agent) StdoutLine: {'line': b"[ 18%] \x1b[34m\x1b[1mPerforming update step for 'xrceagent'\x1b[0m\n"}
+[16.841153] (micro_ros_agent) StdoutLine: {'line': b"[ 25%] \x1b[34m\x1b[1mNo patch step for 'xrceagent'\x1b[0m\n"}
+[16.867159] (micro_ros_agent) StdoutLine: {'line': b"[ 31%] \x1b[34m\x1b[1mPerforming configure step for 'xrceagent'\x1b[0m\n"}
+[16.876925] (micro_ros_agent) StdoutLine: {'line': b'loading initial cache file /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/tmp/xrceagent-cache-.cmake\n'}
+[16.878591] (-) TimerEvent: {}
+[16.937249] (micro_ros_agent) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[16.948751] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[16.978724] (-) TimerEvent: {}
+[17.036886] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[17.044860] (micro_ros_agent) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[17.045039] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[17.045130] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[17.078802] (-) TimerEvent: {}
+[17.089307] (micro_ros_agent) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[17.098781] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[17.178932] (-) TimerEvent: {}
+[17.197622] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[17.203125] (micro_ros_agent) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[17.203353] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[17.203754] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[17.226612] (micro_ros_agent) StdoutLine: {'line': b'-- Configuring done (0.3s)\n'}
+[17.228126] (micro_ros_agent) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[17.228367] (micro_ros_agent) StdoutLine: {'line': b'-- Build files have been written to: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build\n'}
+[17.243060] (micro_ros_agent) StdoutLine: {'line': b"[ 37%] \x1b[34m\x1b[1mPerforming build step for 'xrceagent'\x1b[0m\n"}
+[17.279138] (-) TimerEvent: {}
+[17.288368] (micro_ros_agent) StdoutLine: {'line': b"[  6%] \x1b[34m\x1b[1mCreating directories for 'spdlog'\x1b[0m\n"}
+[17.318296] (micro_ros_agent) StdoutLine: {'line': b"[ 12%] \x1b[34m\x1b[1mPerforming download step (git clone) for 'spdlog'\x1b[0m\n"}
+[17.340929] (micro_ros_agent) StderrLine: {'line': b"Cloning into 'spdlog'...\n"}
+[17.379292] (-) TimerEvent: {}
+[17.479789] (-) TimerEvent: {}
+[17.580247] (-) TimerEvent: {}
+[17.680779] (-) TimerEvent: {}
+[17.781294] (-) TimerEvent: {}
+[17.882129] (-) TimerEvent: {}
+[17.982683] (-) TimerEvent: {}
+[18.083213] (-) TimerEvent: {}
+[18.183646] (-) TimerEvent: {}
+[18.284048] (-) TimerEvent: {}
+[18.384597] (-) TimerEvent: {}
+[18.485121] (-) TimerEvent: {}
+[18.585613] (-) TimerEvent: {}
+[18.686084] (-) TimerEvent: {}
+[18.786519] (-) TimerEvent: {}
+[18.886924] (-) TimerEvent: {}
+[18.987473] (-) TimerEvent: {}
+[19.087908] (-) TimerEvent: {}
+[19.188347] (-) TimerEvent: {}
+[19.288768] (-) TimerEvent: {}
+[19.389298] (-) TimerEvent: {}
+[19.489919] (-) TimerEvent: {}
+[19.590465] (-) TimerEvent: {}
+[19.690999] (-) TimerEvent: {}
+[19.791663] (-) TimerEvent: {}
+[19.892273] (-) TimerEvent: {}
+[19.992944] (-) TimerEvent: {}
+[20.093570] (-) TimerEvent: {}
+[20.194180] (-) TimerEvent: {}
+[20.294756] (-) TimerEvent: {}
+[20.395414] (-) TimerEvent: {}
+[20.495937] (-) TimerEvent: {}
+[20.596373] (-) TimerEvent: {}
+[20.696883] (-) TimerEvent: {}
+[20.797377] (-) TimerEvent: {}
+[20.897795] (-) TimerEvent: {}
+[20.998219] (-) TimerEvent: {}
+[21.098671] (-) TimerEvent: {}
+[21.199139] (-) TimerEvent: {}
+[21.299521] (-) TimerEvent: {}
+[21.399925] (-) TimerEvent: {}
+[21.500458] (-) TimerEvent: {}
+[21.600902] (-) TimerEvent: {}
+[21.701381] (-) TimerEvent: {}
+[21.802005] (-) TimerEvent: {}
+[21.902625] (-) TimerEvent: {}
+[22.003163] (-) TimerEvent: {}
+[22.103660] (-) TimerEvent: {}
+[22.204081] (-) TimerEvent: {}
+[22.304627] (-) TimerEvent: {}
+[22.405199] (-) TimerEvent: {}
+[22.505717] (-) TimerEvent: {}
+[22.606106] (-) TimerEvent: {}
+[22.706598] (-) TimerEvent: {}
+[22.806972] (-) TimerEvent: {}
+[22.907484] (-) TimerEvent: {}
+[23.007979] (-) TimerEvent: {}
+[23.108346] (-) TimerEvent: {}
+[23.208745] (-) TimerEvent: {}
+[23.309127] (-) TimerEvent: {}
+[23.409556] (-) TimerEvent: {}
+[23.510199] (-) TimerEvent: {}
+[23.610744] (-) TimerEvent: {}
+[23.711317] (-) TimerEvent: {}
+[23.811772] (-) TimerEvent: {}
+[23.912295] (-) TimerEvent: {}
+[24.012742] (-) TimerEvent: {}
+[24.113265] (-) TimerEvent: {}
+[24.213718] (-) TimerEvent: {}
+[24.314190] (-) TimerEvent: {}
+[24.414630] (-) TimerEvent: {}
+[24.515182] (-) TimerEvent: {}
+[24.615695] (-) TimerEvent: {}
+[24.716212] (-) TimerEvent: {}
+[24.816768] (-) TimerEvent: {}
+[24.917303] (-) TimerEvent: {}
+[25.017787] (-) TimerEvent: {}
+[25.118278] (-) TimerEvent: {}
+[25.218750] (-) TimerEvent: {}
+[25.319261] (-) TimerEvent: {}
+[25.419856] (-) TimerEvent: {}
+[25.520412] (-) TimerEvent: {}
+[25.620912] (-) TimerEvent: {}
+[25.721463] (-) TimerEvent: {}
+[25.821934] (-) TimerEvent: {}
+[25.922439] (-) TimerEvent: {}
+[26.022880] (-) TimerEvent: {}
+[26.123412] (-) TimerEvent: {}
+[26.223824] (-) TimerEvent: {}
+[26.324341] (-) TimerEvent: {}
+[26.424758] (-) TimerEvent: {}
+[26.525263] (-) TimerEvent: {}
+[26.625722] (-) TimerEvent: {}
+[26.726251] (-) TimerEvent: {}
+[26.826781] (-) TimerEvent: {}
+[26.927355] (-) TimerEvent: {}
+[27.027936] (-) TimerEvent: {}
+[27.128548] (-) TimerEvent: {}
+[27.229116] (-) TimerEvent: {}
+[27.329557] (-) TimerEvent: {}
+[27.429913] (-) TimerEvent: {}
+[27.530449] (-) TimerEvent: {}
+[27.630928] (-) TimerEvent: {}
+[27.731408] (-) TimerEvent: {}
+[27.831960] (-) TimerEvent: {}
+[27.932551] (-) TimerEvent: {}
+[28.033219] (-) TimerEvent: {}
+[28.133789] (-) TimerEvent: {}
+[28.234417] (-) TimerEvent: {}
+[28.335042] (-) TimerEvent: {}
+[28.435617] (-) TimerEvent: {}
+[28.536061] (-) TimerEvent: {}
+[28.636555] (-) TimerEvent: {}
+[28.737042] (-) TimerEvent: {}
+[28.837602] (-) TimerEvent: {}
+[28.937991] (-) TimerEvent: {}
+[29.038586] (-) TimerEvent: {}
+[29.139116] (-) TimerEvent: {}
+[29.239656] (-) TimerEvent: {}
+[29.340134] (-) TimerEvent: {}
+[29.440709] (-) TimerEvent: {}
+[29.541177] (-) TimerEvent: {}
+[29.641733] (-) TimerEvent: {}
+[29.742400] (-) TimerEvent: {}
+[29.843060] (-) TimerEvent: {}
+[29.943617] (-) TimerEvent: {}
+[30.044221] (-) TimerEvent: {}
+[30.144703] (-) TimerEvent: {}
+[30.245097] (-) TimerEvent: {}
+[30.345513] (-) TimerEvent: {}
+[30.446060] (-) TimerEvent: {}
+[30.546609] (-) TimerEvent: {}
+[30.647106] (-) TimerEvent: {}
+[30.747654] (-) TimerEvent: {}
+[30.848099] (-) TimerEvent: {}
+[30.948707] (-) TimerEvent: {}
+[31.049251] (-) TimerEvent: {}
+[31.149745] (-) TimerEvent: {}
+[31.250092] (-) TimerEvent: {}
+[31.350479] (-) TimerEvent: {}
+[31.450834] (-) TimerEvent: {}
+[31.551387] (-) TimerEvent: {}
+[31.651996] (-) TimerEvent: {}
+[31.752546] (-) TimerEvent: {}
+[31.853072] (-) TimerEvent: {}
+[31.953678] (-) TimerEvent: {}
+[32.054095] (-) TimerEvent: {}
+[32.154655] (-) TimerEvent: {}
+[32.255135] (-) TimerEvent: {}
+[32.355727] (-) TimerEvent: {}
+[32.456184] (-) TimerEvent: {}
+[32.556760] (-) TimerEvent: {}
+[32.657277] (-) TimerEvent: {}
+[32.757904] (-) TimerEvent: {}
+[32.858515] (-) TimerEvent: {}
+[32.959031] (-) TimerEvent: {}
+[33.059610] (-) TimerEvent: {}
+[33.160154] (-) TimerEvent: {}
+[33.260767] (-) TimerEvent: {}
+[33.361225] (-) TimerEvent: {}
+[33.461592] (-) TimerEvent: {}
+[33.561964] (-) TimerEvent: {}
+[33.662482] (-) TimerEvent: {}
+[33.762949] (-) TimerEvent: {}
+[33.863383] (-) TimerEvent: {}
+[33.963817] (-) TimerEvent: {}
+[34.064319] (-) TimerEvent: {}
+[34.164803] (-) TimerEvent: {}
+[34.265339] (-) TimerEvent: {}
+[34.365831] (-) TimerEvent: {}
+[34.466269] (-) TimerEvent: {}
+[34.566796] (-) TimerEvent: {}
+[34.667240] (-) TimerEvent: {}
+[34.767728] (-) TimerEvent: {}
+[34.868231] (-) TimerEvent: {}
+[34.968651] (-) TimerEvent: {}
+[35.069106] (-) TimerEvent: {}
+[35.169576] (-) TimerEvent: {}
+[35.269928] (-) TimerEvent: {}
+[35.370362] (-) TimerEvent: {}
+[35.470699] (-) TimerEvent: {}
+[35.571186] (-) TimerEvent: {}
+[35.671648] (-) TimerEvent: {}
+[35.771940] (-) TimerEvent: {}
+[35.872366] (-) TimerEvent: {}
+[35.972737] (-) TimerEvent: {}
+[36.073049] (-) TimerEvent: {}
+[36.173544] (-) TimerEvent: {}
+[36.274065] (-) TimerEvent: {}
+[36.374524] (-) TimerEvent: {}
+[36.475096] (-) TimerEvent: {}
+[36.575726] (-) TimerEvent: {}
+[36.676258] (-) TimerEvent: {}
+[36.776667] (-) TimerEvent: {}
+[36.877117] (-) TimerEvent: {}
+[36.977548] (-) TimerEvent: {}
+[37.078059] (-) TimerEvent: {}
+[37.178649] (-) TimerEvent: {}
+[37.279155] (-) TimerEvent: {}
+[37.379728] (-) TimerEvent: {}
+[37.480341] (-) TimerEvent: {}
+[37.580961] (-) TimerEvent: {}
+[37.681554] (-) TimerEvent: {}
+[37.781979] (-) TimerEvent: {}
+[37.882576] (-) TimerEvent: {}
+[37.983213] (-) TimerEvent: {}
+[38.083748] (-) TimerEvent: {}
+[38.184215] (-) TimerEvent: {}
+[38.284711] (-) TimerEvent: {}
+[38.385219] (-) TimerEvent: {}
+[38.485802] (-) TimerEvent: {}
+[38.586322] (-) TimerEvent: {}
+[38.686873] (-) TimerEvent: {}
+[38.787413] (-) TimerEvent: {}
+[38.887874] (-) TimerEvent: {}
+[38.988356] (-) TimerEvent: {}
+[39.088776] (-) TimerEvent: {}
+[39.189271] (-) TimerEvent: {}
+[39.289820] (-) TimerEvent: {}
+[39.390453] (-) TimerEvent: {}
+[39.490898] (-) TimerEvent: {}
+[39.591366] (-) TimerEvent: {}
+[39.691851] (-) TimerEvent: {}
+[39.792223] (-) TimerEvent: {}
+[39.892702] (-) TimerEvent: {}
+[39.993108] (-) TimerEvent: {}
+[40.093637] (-) TimerEvent: {}
+[40.194112] (-) TimerEvent: {}
+[40.294619] (-) TimerEvent: {}
+[40.395069] (-) TimerEvent: {}
+[40.495359] (-) TimerEvent: {}
+[40.595710] (-) TimerEvent: {}
+[40.696067] (-) TimerEvent: {}
+[40.796552] (-) TimerEvent: {}
+[40.896911] (-) TimerEvent: {}
+[40.997419] (-) TimerEvent: {}
+[41.097810] (-) TimerEvent: {}
+[41.198288] (-) TimerEvent: {}
+[41.298820] (-) TimerEvent: {}
+[41.399261] (-) TimerEvent: {}
+[41.499681] (-) TimerEvent: {}
+[41.600109] (-) TimerEvent: {}
+[41.700587] (-) TimerEvent: {}
+[41.801031] (-) TimerEvent: {}
+[41.901470] (-) TimerEvent: {}
+[42.001954] (-) TimerEvent: {}
+[42.102403] (-) TimerEvent: {}
+[42.202890] (-) TimerEvent: {}
+[42.303410] (-) TimerEvent: {}
+[42.404002] (-) TimerEvent: {}
+[42.504588] (-) TimerEvent: {}
+[42.605105] (-) TimerEvent: {}
+[42.705631] (-) TimerEvent: {}
+[42.806159] (-) TimerEvent: {}
+[42.906773] (-) TimerEvent: {}
+[43.007344] (-) TimerEvent: {}
+[43.107901] (-) TimerEvent: {}
+[43.208454] (-) TimerEvent: {}
+[43.309005] (-) TimerEvent: {}
+[43.409577] (-) TimerEvent: {}
+[43.510124] (-) TimerEvent: {}
+[43.610681] (-) TimerEvent: {}
+[43.711056] (-) TimerEvent: {}
+[43.811340] (-) TimerEvent: {}
+[43.911795] (-) TimerEvent: {}
+[44.012239] (-) TimerEvent: {}
+[44.112725] (-) TimerEvent: {}
+[44.213182] (-) TimerEvent: {}
+[44.313714] (-) TimerEvent: {}
+[44.414140] (-) TimerEvent: {}
+[44.514710] (-) TimerEvent: {}
+[44.615167] (-) TimerEvent: {}
+[44.715713] (-) TimerEvent: {}
+[44.816222] (-) TimerEvent: {}
+[44.916787] (-) TimerEvent: {}
+[45.017339] (-) TimerEvent: {}
+[45.117797] (-) TimerEvent: {}
+[45.218308] (-) TimerEvent: {}
+[45.318732] (-) TimerEvent: {}
+[45.419091] (-) TimerEvent: {}
+[45.519500] (-) TimerEvent: {}
+[45.619818] (-) TimerEvent: {}
+[45.720208] (-) TimerEvent: {}
+[45.820738] (-) TimerEvent: {}
+[45.921163] (-) TimerEvent: {}
+[46.021736] (-) TimerEvent: {}
+[46.122181] (-) TimerEvent: {}
+[46.222630] (-) TimerEvent: {}
+[46.323069] (-) TimerEvent: {}
+[46.423678] (-) TimerEvent: {}
+[46.524250] (-) TimerEvent: {}
+[46.624899] (-) TimerEvent: {}
+[46.725291] (-) TimerEvent: {}
+[46.825698] (-) TimerEvent: {}
+[46.926119] (-) TimerEvent: {}
+[47.026647] (-) TimerEvent: {}
+[47.127062] (-) TimerEvent: {}
+[47.227630] (-) TimerEvent: {}
+[47.328068] (-) TimerEvent: {}
+[47.428559] (-) TimerEvent: {}
+[47.529002] (-) TimerEvent: {}
+[47.629597] (-) TimerEvent: {}
+[47.730034] (-) TimerEvent: {}
+[47.830585] (-) TimerEvent: {}
+[47.930969] (-) TimerEvent: {}
+[48.031353] (-) TimerEvent: {}
+[48.131800] (-) TimerEvent: {}
+[48.232308] (-) TimerEvent: {}
+[48.332863] (-) TimerEvent: {}
+[48.433433] (-) TimerEvent: {}
+[48.534020] (-) TimerEvent: {}
+[48.634529] (-) TimerEvent: {}
+[48.734904] (-) TimerEvent: {}
+[48.835433] (-) TimerEvent: {}
+[48.935910] (-) TimerEvent: {}
+[49.036411] (-) TimerEvent: {}
+[49.136879] (-) TimerEvent: {}
+[49.237401] (-) TimerEvent: {}
+[49.338021] (-) TimerEvent: {}
+[49.438583] (-) TimerEvent: {}
+[49.539098] (-) TimerEvent: {}
+[49.639614] (-) TimerEvent: {}
+[49.740069] (-) TimerEvent: {}
+[49.840603] (-) TimerEvent: {}
+[49.941145] (-) TimerEvent: {}
+[50.041702] (-) TimerEvent: {}
+[50.142150] (-) TimerEvent: {}
+[50.242568] (-) TimerEvent: {}
+[50.342969] (-) TimerEvent: {}
+[50.443457] (-) TimerEvent: {}
+[50.543894] (-) TimerEvent: {}
+[50.644402] (-) TimerEvent: {}
+[50.744821] (-) TimerEvent: {}
+[50.845229] (-) TimerEvent: {}
+[50.945696] (-) TimerEvent: {}
+[51.046104] (-) TimerEvent: {}
+[51.146626] (-) TimerEvent: {}
+[51.246996] (-) TimerEvent: {}
+[51.347560] (-) TimerEvent: {}
+[51.448046] (-) TimerEvent: {}
+[51.548616] (-) TimerEvent: {}
+[51.649006] (-) TimerEvent: {}
+[51.749514] (-) TimerEvent: {}
+[51.849870] (-) TimerEvent: {}
+[51.950214] (-) TimerEvent: {}
+[52.050652] (-) TimerEvent: {}
+[52.150878] (-) TimerEvent: {}
+[52.251148] (-) TimerEvent: {}
+[52.351622] (-) TimerEvent: {}
+[52.452154] (-) TimerEvent: {}
+[52.552703] (-) TimerEvent: {}
+[52.653270] (-) TimerEvent: {}
+[52.753905] (-) TimerEvent: {}
+[52.854539] (-) TimerEvent: {}
+[52.955068] (-) TimerEvent: {}
+[53.055607] (-) TimerEvent: {}
+[53.156192] (-) TimerEvent: {}
+[53.256788] (-) TimerEvent: {}
+[53.357377] (-) TimerEvent: {}
+[53.457954] (-) TimerEvent: {}
+[53.558346] (-) TimerEvent: {}
+[53.658846] (-) TimerEvent: {}
+[53.759231] (-) TimerEvent: {}
+[53.859688] (-) TimerEvent: {}
+[53.960061] (-) TimerEvent: {}
+[54.060559] (-) TimerEvent: {}
+[54.161015] (-) TimerEvent: {}
+[54.261601] (-) TimerEvent: {}
+[54.362040] (-) TimerEvent: {}
+[54.462602] (-) TimerEvent: {}
+[54.563129] (-) TimerEvent: {}
+[54.663686] (-) TimerEvent: {}
+[54.764244] (-) TimerEvent: {}
+[54.864783] (-) TimerEvent: {}
+[54.965258] (-) TimerEvent: {}
+[55.065809] (-) TimerEvent: {}
+[55.166351] (-) TimerEvent: {}
+[55.266810] (-) TimerEvent: {}
+[55.367236] (-) TimerEvent: {}
+[55.467694] (-) TimerEvent: {}
+[55.568109] (-) TimerEvent: {}
+[55.668522] (-) TimerEvent: {}
+[55.768950] (-) TimerEvent: {}
+[55.869511] (-) TimerEvent: {}
+[55.969971] (-) TimerEvent: {}
+[56.070600] (-) TimerEvent: {}
+[56.170993] (-) TimerEvent: {}
+[56.271371] (-) TimerEvent: {}
+[56.371772] (-) TimerEvent: {}
+[56.472180] (-) TimerEvent: {}
+[56.572675] (-) TimerEvent: {}
+[56.673079] (-) TimerEvent: {}
+[56.773518] (-) TimerEvent: {}
+[56.873850] (-) TimerEvent: {}
+[56.974169] (-) TimerEvent: {}
+[57.074545] (-) TimerEvent: {}
+[57.174990] (-) TimerEvent: {}
+[57.275481] (-) TimerEvent: {}
+[57.376022] (-) TimerEvent: {}
+[57.476558] (-) TimerEvent: {}
+[57.577031] (-) TimerEvent: {}
+[57.677577] (-) TimerEvent: {}
+[57.777972] (-) TimerEvent: {}
+[57.878548] (-) TimerEvent: {}
+[57.979105] (-) TimerEvent: {}
+[58.079591] (-) TimerEvent: {}
+[58.180115] (-) TimerEvent: {}
+[58.280667] (-) TimerEvent: {}
+[58.381228] (-) TimerEvent: {}
+[58.481701] (-) TimerEvent: {}
+[58.582248] (-) TimerEvent: {}
+[58.682620] (-) TimerEvent: {}
+[58.783061] (-) TimerEvent: {}
+[58.883615] (-) TimerEvent: {}
+[58.984115] (-) TimerEvent: {}
+[59.084625] (-) TimerEvent: {}
+[59.185064] (-) TimerEvent: {}
+[59.285484] (-) TimerEvent: {}
+[59.385914] (-) TimerEvent: {}
+[59.486404] (-) TimerEvent: {}
+[59.586849] (-) TimerEvent: {}
+[59.687361] (-) TimerEvent: {}
+[59.787887] (-) TimerEvent: {}
+[59.888446] (-) TimerEvent: {}
+[59.988974] (-) TimerEvent: {}
+[60.089464] (-) TimerEvent: {}
+[60.190016] (-) TimerEvent: {}
+[60.290517] (-) TimerEvent: {}
+[60.390917] (-) TimerEvent: {}
+[60.491357] (-) TimerEvent: {}
+[60.591812] (-) TimerEvent: {}
+[60.692216] (-) TimerEvent: {}
+[60.792829] (-) TimerEvent: {}
+[60.893294] (-) TimerEvent: {}
+[60.993758] (-) TimerEvent: {}
+[61.094252] (-) TimerEvent: {}
+[61.194691] (-) TimerEvent: {}
+[61.295083] (-) TimerEvent: {}
+[61.395560] (-) TimerEvent: {}
+[61.496001] (-) TimerEvent: {}
+[61.596596] (-) TimerEvent: {}
+[61.696957] (-) TimerEvent: {}
+[61.797291] (-) TimerEvent: {}
+[61.897661] (-) TimerEvent: {}
+[61.998103] (-) TimerEvent: {}
+[62.098458] (-) TimerEvent: {}
+[62.198764] (-) TimerEvent: {}
+[62.299114] (-) TimerEvent: {}
+[62.399545] (-) TimerEvent: {}
+[62.500096] (-) TimerEvent: {}
+[62.600669] (-) TimerEvent: {}
+[62.701030] (-) TimerEvent: {}
+[62.801563] (-) TimerEvent: {}
+[62.901927] (-) TimerEvent: {}
+[63.002377] (-) TimerEvent: {}
+[63.102804] (-) TimerEvent: {}
+[63.203163] (-) TimerEvent: {}
+[63.303636] (-) TimerEvent: {}
+[63.403979] (-) TimerEvent: {}
+[63.504482] (-) TimerEvent: {}
+[63.604901] (-) TimerEvent: {}
+[63.705477] (-) TimerEvent: {}
+[63.805931] (-) TimerEvent: {}
+[63.906526] (-) TimerEvent: {}
+[64.006940] (-) TimerEvent: {}
+[64.107474] (-) TimerEvent: {}
+[64.207939] (-) TimerEvent: {}
+[64.308448] (-) TimerEvent: {}
+[64.408914] (-) TimerEvent: {}
+[64.509468] (-) TimerEvent: {}
+[64.609929] (-) TimerEvent: {}
+[64.710370] (-) TimerEvent: {}
+[64.810818] (-) TimerEvent: {}
+[64.911228] (-) TimerEvent: {}
+[65.011701] (-) TimerEvent: {}
+[65.112175] (-) TimerEvent: {}
+[65.212626] (-) TimerEvent: {}
+[65.313018] (-) TimerEvent: {}
+[65.413508] (-) TimerEvent: {}
+[65.513906] (-) TimerEvent: {}
+[65.614359] (-) TimerEvent: {}
+[65.714847] (-) TimerEvent: {}
+[65.815278] (-) TimerEvent: {}
+[65.915817] (-) TimerEvent: {}
+[66.016233] (-) TimerEvent: {}
+[66.116724] (-) TimerEvent: {}
+[66.217057] (-) TimerEvent: {}
+[66.317450] (-) TimerEvent: {}
+[66.417942] (-) TimerEvent: {}
+[66.518527] (-) TimerEvent: {}
+[66.618981] (-) TimerEvent: {}
+[66.719450] (-) TimerEvent: {}
+[66.819919] (-) TimerEvent: {}
+[66.920426] (-) TimerEvent: {}
+[67.020920] (-) TimerEvent: {}
+[67.121315] (-) TimerEvent: {}
+[67.221775] (-) TimerEvent: {}
+[67.322195] (-) TimerEvent: {}
+[67.422668] (-) TimerEvent: {}
+[67.523109] (-) TimerEvent: {}
+[67.623568] (-) TimerEvent: {}
+[67.723933] (-) TimerEvent: {}
+[67.824514] (-) TimerEvent: {}
+[67.924931] (-) TimerEvent: {}
+[68.025515] (-) TimerEvent: {}
+[68.125912] (-) TimerEvent: {}
+[68.226312] (-) TimerEvent: {}
+[68.326816] (-) TimerEvent: {}
+[68.427198] (-) TimerEvent: {}
+[68.527807] (-) TimerEvent: {}
+[68.628268] (-) TimerEvent: {}
+[68.728702] (-) TimerEvent: {}
+[68.829214] (-) TimerEvent: {}
+[68.929690] (-) TimerEvent: {}
+[69.030274] (-) TimerEvent: {}
+[69.130777] (-) TimerEvent: {}
+[69.231179] (-) TimerEvent: {}
+[69.331592] (-) TimerEvent: {}
+[69.432013] (-) TimerEvent: {}
+[69.532471] (-) TimerEvent: {}
+[69.632881] (-) TimerEvent: {}
+[69.733338] (-) TimerEvent: {}
+[69.833890] (-) TimerEvent: {}
+[69.934267] (-) TimerEvent: {}
+[70.034706] (-) TimerEvent: {}
+[70.135225] (-) TimerEvent: {}
+[70.235762] (-) TimerEvent: {}
+[70.336219] (-) TimerEvent: {}
+[70.436639] (-) TimerEvent: {}
+[70.537200] (-) TimerEvent: {}
+[70.637705] (-) TimerEvent: {}
+[70.738261] (-) TimerEvent: {}
+[70.838774] (-) TimerEvent: {}
+[70.939257] (-) TimerEvent: {}
+[71.039684] (-) TimerEvent: {}
+[71.140098] (-) TimerEvent: {}
+[71.240468] (-) TimerEvent: {}
+[71.340826] (-) TimerEvent: {}
+[71.441210] (-) TimerEvent: {}
+[71.541658] (-) TimerEvent: {}
+[71.641988] (-) TimerEvent: {}
+[71.742501] (-) TimerEvent: {}
+[71.842889] (-) TimerEvent: {}
+[71.943348] (-) TimerEvent: {}
+[72.043891] (-) TimerEvent: {}
+[72.144301] (-) TimerEvent: {}
+[72.244826] (-) TimerEvent: {}
+[72.345364] (-) TimerEvent: {}
+[72.445883] (-) TimerEvent: {}
+[72.546300] (-) TimerEvent: {}
+[72.646880] (-) TimerEvent: {}
+[72.747400] (-) TimerEvent: {}
+[72.847852] (-) TimerEvent: {}
+[72.948394] (-) TimerEvent: {}
+[73.048901] (-) TimerEvent: {}
+[73.149475] (-) TimerEvent: {}
+[73.249908] (-) TimerEvent: {}
+[73.350249] (-) TimerEvent: {}
+[73.450709] (-) TimerEvent: {}
+[73.551111] (-) TimerEvent: {}
+[73.651651] (-) TimerEvent: {}
+[73.752056] (-) TimerEvent: {}
+[73.852560] (-) TimerEvent: {}
+[73.952944] (-) TimerEvent: {}
+[74.053541] (-) TimerEvent: {}
+[74.154093] (-) TimerEvent: {}
+[74.254644] (-) TimerEvent: {}
+[74.355053] (-) TimerEvent: {}
+[74.457709] (-) TimerEvent: {}
+[74.558233] (-) TimerEvent: {}
+[74.658670] (-) TimerEvent: {}
+[74.759044] (-) TimerEvent: {}
+[74.859459] (-) TimerEvent: {}
+[74.959793] (-) TimerEvent: {}
+[75.060173] (-) TimerEvent: {}
+[75.160664] (-) TimerEvent: {}
+[75.261118] (-) TimerEvent: {}
+[75.361622] (-) TimerEvent: {}
+[75.462036] (-) TimerEvent: {}
+[75.562413] (-) TimerEvent: {}
+[75.662898] (-) TimerEvent: {}
+[75.763405] (-) TimerEvent: {}
+[75.863899] (-) TimerEvent: {}
+[75.964386] (-) TimerEvent: {}
+[76.064716] (-) TimerEvent: {}
+[76.165065] (-) TimerEvent: {}
+[76.265534] (-) TimerEvent: {}
+[76.365875] (-) TimerEvent: {}
+[76.466165] (-) TimerEvent: {}
+[76.566641] (-) TimerEvent: {}
+[76.666931] (-) TimerEvent: {}
+[76.767281] (-) TimerEvent: {}
+[76.867756] (-) TimerEvent: {}
+[76.968234] (-) TimerEvent: {}
+[77.068731] (-) TimerEvent: {}
+[77.169139] (-) TimerEvent: {}
+[77.269608] (-) TimerEvent: {}
+[77.370135] (-) TimerEvent: {}
+[77.470627] (-) TimerEvent: {}
+[77.570983] (-) TimerEvent: {}
+[77.671347] (-) TimerEvent: {}
+[77.771678] (-) TimerEvent: {}
+[77.872151] (-) TimerEvent: {}
+[77.972644] (-) TimerEvent: {}
+[78.073052] (-) TimerEvent: {}
+[78.173461] (-) TimerEvent: {}
+[78.273751] (-) TimerEvent: {}
+[78.374185] (-) TimerEvent: {}
+[78.474603] (-) TimerEvent: {}
+[78.574997] (-) TimerEvent: {}
+[78.675348] (-) TimerEvent: {}
+[78.775847] (-) TimerEvent: {}
+[78.876306] (-) TimerEvent: {}
+[78.976795] (-) TimerEvent: {}
+[79.077224] (-) TimerEvent: {}
+[79.177553] (-) TimerEvent: {}
+[79.277997] (-) TimerEvent: {}
+[79.378453] (-) TimerEvent: {}
+[79.478749] (-) TimerEvent: {}
+[79.579086] (-) TimerEvent: {}
+[79.679576] (-) TimerEvent: {}
+[79.779994] (-) TimerEvent: {}
+[79.880363] (-) TimerEvent: {}
+[79.980798] (-) TimerEvent: {}
+[80.081269] (-) TimerEvent: {}
+[80.181786] (-) TimerEvent: {}
+[80.282139] (-) TimerEvent: {}
+[80.382518] (-) TimerEvent: {}
+[80.483075] (-) TimerEvent: {}
+[80.583565] (-) TimerEvent: {}
+[80.683977] (-) TimerEvent: {}
+[80.784437] (-) TimerEvent: {}
+[80.884825] (-) TimerEvent: {}
+[80.985097] (-) TimerEvent: {}
+[81.085420] (-) TimerEvent: {}
+[81.088258] (micro_ros_agent) StderrLine: {'line': b'HEAD is now at eb322062 Bump version to 1.9.2\n'}
+[81.155423] (micro_ros_agent) StdoutLine: {'line': b"[ 18%] \x1b[34m\x1b[1mPerforming update step for 'spdlog'\x1b[0m\n"}
+[81.185600] (-) TimerEvent: {}
+[81.186551] (micro_ros_agent) StdoutLine: {'line': b"[ 25%] \x1b[34m\x1b[1mNo patch step for 'spdlog'\x1b[0m\n"}
+[81.215309] (micro_ros_agent) StdoutLine: {'line': b"[ 31%] \x1b[34m\x1b[1mPerforming configure step for 'spdlog'\x1b[0m\n"}
+[81.225744] (micro_ros_agent) StdoutLine: {'line': b'loading initial cache file /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/spdlog/tmp/spdlog-cache-.cmake\n'}
+[81.284455] (micro_ros_agent) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[81.285667] (-) TimerEvent: {}
+[81.299227] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[81.385775] (-) TimerEvent: {}
+[81.406268] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[81.411634] (micro_ros_agent) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[81.411833] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[81.412022] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[81.412400] (micro_ros_agent) StdoutLine: {'line': b'-- Build spdlog: 1.9.2\n'}
+[81.414421] (micro_ros_agent) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[81.485883] (-) TimerEvent: {}
+[81.502065] (micro_ros_agent) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[81.502888] (micro_ros_agent) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[81.503087] (micro_ros_agent) StdoutLine: {'line': b'-- Build type: Release\n'}
+[81.503583] (micro_ros_agent) StdoutLine: {'line': b'-- Generating example(s)\n'}
+[81.504206] (micro_ros_agent) StdoutLine: {'line': b'-- Generating install\n'}
+[81.508660] (micro_ros_agent) StdoutLine: {'line': b'-- Configuring done (0.3s)\n'}
+[81.512106] (micro_ros_agent) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[81.512357] (micro_ros_agent) StdoutLine: {'line': b'-- Build files have been written to: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/spdlog/src/spdlog-build\n'}
+[81.525847] (micro_ros_agent) StdoutLine: {'line': b"[ 37%] \x1b[34m\x1b[1mPerforming build step for 'spdlog'\x1b[0m\n"}
+[81.569539] (micro_ros_agent) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding CXX object CMakeFiles/spdlog.dir/src/stdout_sinks.cpp.o\x1b[0m\n'}
+[81.569695] (micro_ros_agent) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding CXX object CMakeFiles/spdlog.dir/src/color_sinks.cpp.o\x1b[0m\n'}
+[81.569756] (micro_ros_agent) StdoutLine: {'line': b'[ 30%] \x1b[32mBuilding CXX object CMakeFiles/spdlog.dir/src/async.cpp.o\x1b[0m\n'}
+[81.570759] (micro_ros_agent) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/spdlog.dir/src/spdlog.cpp.o\x1b[0m\n'}
+[81.571451] (micro_ros_agent) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/spdlog.dir/src/file_sinks.cpp.o\x1b[0m\n'}
+[81.571688] (micro_ros_agent) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding CXX object CMakeFiles/spdlog.dir/src/fmt.cpp.o\x1b[0m\n'}
+[81.571968] (micro_ros_agent) StdoutLine: {'line': b'[ 70%] \x1b[32mBuilding CXX object CMakeFiles/spdlog.dir/src/cfg.cpp.o\x1b[0m\n'}
+[81.586014] (-) TimerEvent: {}
+[81.686429] (-) TimerEvent: {}
+[81.786756] (-) TimerEvent: {}
+[81.887124] (-) TimerEvent: {}
+[81.987494] (-) TimerEvent: {}
+[82.087739] (-) TimerEvent: {}
+[82.187981] (-) TimerEvent: {}
+[82.288245] (-) TimerEvent: {}
+[82.388566] (-) TimerEvent: {}
+[82.488807] (-) TimerEvent: {}
+[82.589077] (-) TimerEvent: {}
+[82.689420] (-) TimerEvent: {}
+[82.789677] (-) TimerEvent: {}
+[82.889924] (-) TimerEvent: {}
+[82.990265] (-) TimerEvent: {}
+[83.090538] (-) TimerEvent: {}
+[83.190786] (-) TimerEvent: {}
+[83.291030] (-) TimerEvent: {}
+[83.391300] (-) TimerEvent: {}
+[83.491645] (-) TimerEvent: {}
+[83.591890] (-) TimerEvent: {}
+[83.692231] (-) TimerEvent: {}
+[83.792598] (-) TimerEvent: {}
+[83.892873] (-) TimerEvent: {}
+[83.993230] (-) TimerEvent: {}
+[84.093549] (-) TimerEvent: {}
+[84.194086] (-) TimerEvent: {}
+[84.294383] (-) TimerEvent: {}
+[84.394687] (-) TimerEvent: {}
+[84.494981] (-) TimerEvent: {}
+[84.595301] (-) TimerEvent: {}
+[84.695591] (-) TimerEvent: {}
+[84.795893] (-) TimerEvent: {}
+[84.896106] (-) TimerEvent: {}
+[84.996394] (-) TimerEvent: {}
+[85.096667] (-) TimerEvent: {}
+[85.196940] (-) TimerEvent: {}
+[85.297204] (-) TimerEvent: {}
+[85.397497] (-) TimerEvent: {}
+[85.423536] (micro_ros_agent) StdoutLine: {'line': b'[ 80%] \x1b[32m\x1b[1mLinking CXX static library libspdlog.a\x1b[0m\n'}
+[85.460985] (micro_ros_agent) StdoutLine: {'line': b'[ 80%] Built target spdlog\n'}
+[85.488071] (micro_ros_agent) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding CXX object example/CMakeFiles/example.dir/example.cpp.o\x1b[0m\n'}
+[85.497687] (-) TimerEvent: {}
+[85.597980] (-) TimerEvent: {}
+[85.698263] (-) TimerEvent: {}
+[85.798577] (-) TimerEvent: {}
+[85.898896] (-) TimerEvent: {}
+[85.999200] (-) TimerEvent: {}
+[86.099514] (-) TimerEvent: {}
+[86.199849] (-) TimerEvent: {}
+[86.300167] (-) TimerEvent: {}
+[86.400451] (-) TimerEvent: {}
+[86.500728] (-) TimerEvent: {}
+[86.601006] (-) TimerEvent: {}
+[86.701321] (-) TimerEvent: {}
+[86.801608] (-) TimerEvent: {}
+[86.901820] (-) TimerEvent: {}
+[87.002054] (-) TimerEvent: {}
+[87.102383] (-) TimerEvent: {}
+[87.202703] (-) TimerEvent: {}
+[87.303010] (-) TimerEvent: {}
+[87.403314] (-) TimerEvent: {}
+[87.503658] (-) TimerEvent: {}
+[87.604054] (-) TimerEvent: {}
+[87.699200] (micro_ros_agent) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable example\x1b[0m\n'}
+[87.704146] (-) TimerEvent: {}
+[87.756802] (micro_ros_agent) StdoutLine: {'line': b'[100%] Built target example\n'}
+[87.780595] (micro_ros_agent) StdoutLine: {'line': b"[ 43%] \x1b[34m\x1b[1mPerforming install step for 'spdlog'\x1b[0m\n"}
+[87.804254] (-) TimerEvent: {}
+[87.838221] (micro_ros_agent) StdoutLine: {'line': b'[ 80%] Built target spdlog\n'}
+[87.865762] (micro_ros_agent) StdoutLine: {'line': b'[100%] Built target example\n'}
+[87.886726] (micro_ros_agent) StdoutLine: {'line': b'\x1b[36mInstall the project...\x1b[0m\n'}
+[87.895392] (micro_ros_agent) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[87.895567] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include\n'}
+[87.895776] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog\n'}
+[87.896117] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks\n'}
+[87.896193] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/qt_sinks.h\n'}
+[87.896258] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/systemd_sink.h\n'}
+[87.896318] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/sink-inl.h\n'}
+[87.896377] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/basic_file_sink.h\n'}
+[87.896438] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/syslog_sink.h\n'}
+[87.896590] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/stdout_color_sinks-inl.h\n'}
+[87.896653] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/ringbuffer_sink.h\n'}
+[87.896711] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/hourly_file_sink.h\n'}
+[87.896770] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/android_sink.h\n'}
+[87.896825] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/ansicolor_sink.h\n'}
+[87.896932] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/sink.h\n'}
+[87.896988] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/ansicolor_sink-inl.h\n'}
+[87.897044] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/ostream_sink.h\n'}
+[87.897100] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/base_sink-inl.h\n'}
+[87.897178] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/base_sink.h\n'}
+[87.897234] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/wincolor_sink-inl.h\n'}
+[87.897292] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/stdout_sinks-inl.h\n'}
+[87.897349] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/rotating_file_sink-inl.h\n'}
+[87.897403] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/stdout_color_sinks.h\n'}
+[87.897459] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/rotating_file_sink.h\n'}
+[87.897521] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/tcp_sink.h\n'}
+[87.897578] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/msvc_sink.h\n'}
+[87.897661] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/stdout_sinks.h\n'}
+[87.897730] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/wincolor_sink.h\n'}
+[87.897789] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/mongo_sink.h\n'}
+[87.897846] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/dup_filter_sink.h\n'}
+[87.897903] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/basic_file_sink-inl.h\n'}
+[87.897960] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/win_eventlog_sink.h\n'}
+[87.898018] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/null_sink.h\n'}
+[87.898073] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/daily_file_sink.h\n'}
+[87.898128] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/dist_sink.h\n'}
+[87.898185] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/version.h\n'}
+[87.898276] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/async.h\n'}
+[87.898342] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/logger.h\n'}
+[87.898400] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/pattern_formatter.h\n'}
+[87.898457] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/cfg\n'}
+[87.898517] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/cfg/helpers-inl.h\n'}
+[87.898574] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/cfg/env.h\n'}
+[87.898629] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/cfg/argv.h\n'}
+[87.898684] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/cfg/helpers.h\n'}
+[87.898742] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/async_logger.h\n'}
+[87.898799] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fwd.h\n'}
+[87.898855] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/async_logger-inl.h\n'}
+[87.898955] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt\n'}
+[87.899020] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/compile.h\n'}
+[87.899080] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bin_to_hex.h\n'}
+[87.899136] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/xchar.h\n'}
+[87.899214] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/ostr.h\n'}
+[87.899284] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/fmt.h\n'}
+[87.899341] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/chrono.h\n'}
+[87.899398] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/logger-inl.h\n'}
+[87.899471] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details\n'}
+[87.899541] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/tcp_client.h\n'}
+[87.899597] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/synchronous_factory.h\n'}
+[87.899653] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/backtracer-inl.h\n'}
+[87.899710] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/thread_pool.h\n'}
+[87.899765] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/file_helper.h\n'}
+[87.899846] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/periodic_worker.h\n'}
+[87.899901] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/fmt_helper.h\n'}
+[87.899956] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/thread_pool-inl.h\n'}
+[87.900013] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/registry-inl.h\n'}
+[87.900068] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/null_mutex.h\n'}
+[87.900122] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/file_helper-inl.h\n'}
+[87.900176] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/console_globals.h\n'}
+[87.900231] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/circular_q.h\n'}
+[87.900285] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/periodic_worker-inl.h\n'}
+[87.900339] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/registry.h\n'}
+[87.900412] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/log_msg_buffer-inl.h\n'}
+[87.900661] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/log_msg_buffer.h\n'}
+[87.900836] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/log_msg.h\n'}
+[87.900907] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/os.h\n'}
+[87.901002] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/tcp_client-windows.h\n'}
+[87.901105] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/backtracer.h\n'}
+[87.901168] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/os-inl.h\n'}
+[87.901229] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/windows_include.h\n'}
+[87.901284] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/mpmc_blocking_q.h\n'}
+[87.901339] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/log_msg-inl.h\n'}
+[87.901393] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/common.h\n'}
+[87.901449] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/pattern_formatter-inl.h\n'}
+[87.901547] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/tweakme.h\n'}
+[87.901616] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/common-inl.h\n'}
+[87.901668] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/spdlog.h\n'}
+[87.901720] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/stopwatch.h\n'}
+[87.901771] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/formatter.h\n'}
+[87.901820] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/spdlog-inl.h\n'}
+[87.901870] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/lib/libspdlog.a\n'}
+[87.902179] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled/\n'}
+[87.902332] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//ostream.h\n'}
+[87.902395] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//compile.h\n'}
+[87.902474] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//args.h\n'}
+[87.902532] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//format.h\n'}
+[87.902584] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//format-inl.h\n'}
+[87.902664] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//color.h\n'}
+[87.902737] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//xchar.h\n'}
+[87.902812] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//ranges.h\n'}
+[87.902865] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//core.h\n'}
+[87.902930] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//locale.h\n'}
+[87.902993] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//os.h\n'}
+[87.903064] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//printf.h\n'}
+[87.903115] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//chrono.h\n'}
+[87.903194] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/lib/pkgconfig/spdlog.pc\n'}
+[87.903326] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/lib/cmake/spdlog/spdlogConfigTargets.cmake\n'}
+[87.903412] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/lib/cmake/spdlog/spdlogConfigTargets-release.cmake\n'}
+[87.903496] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/lib/cmake/spdlog/spdlogConfig.cmake\n'}
+[87.903559] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/lib/cmake/spdlog/spdlogConfigVersion.cmake\n'}
+[87.904298] (-) TimerEvent: {}
+[87.923990] (micro_ros_agent) StdoutLine: {'line': b"[ 50%] \x1b[34m\x1b[1mCompleted 'spdlog'\x1b[0m\n"}
+[87.959295] (micro_ros_agent) StdoutLine: {'line': b'[ 50%] Built target spdlog\n'}
+[87.981726] (micro_ros_agent) StdoutLine: {'line': b"[ 56%] \x1b[34m\x1b[1mCreating directories for 'uagent'\x1b[0m\n"}
+[88.004474] (-) TimerEvent: {}
+[88.006173] (micro_ros_agent) StdoutLine: {'line': b"[ 62%] \x1b[34m\x1b[1mNo download step for 'uagent'\x1b[0m\n"}
+[88.033087] (micro_ros_agent) StdoutLine: {'line': b"[ 68%] \x1b[34m\x1b[1mNo update step for 'uagent'\x1b[0m\n"}
+[88.061883] (micro_ros_agent) StdoutLine: {'line': b"[ 75%] \x1b[34m\x1b[1mNo patch step for 'uagent'\x1b[0m\n"}
+[88.085693] (micro_ros_agent) StdoutLine: {'line': b"[ 81%] \x1b[34m\x1b[1mPerforming configure step for 'uagent'\x1b[0m\n"}
+[88.096222] (micro_ros_agent) StdoutLine: {'line': b'loading initial cache file /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build/uagent-prefix/tmp/uagent-cache-.cmake\n'}
+[88.102366] (micro_ros_agent) StdoutLine: {'line': b"-- Setting build type to 'Release' as none was specified.\n"}
+[88.104623] (-) TimerEvent: {}
+[88.115985] (micro_ros_agent) StdoutLine: {'line': b'-- Found TinyXML2: /usr/lib/x86_64-linux-gnu/cmake/tinyxml2\n'}
+[88.194799] (micro_ros_agent) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  \n'}
+[88.199453] (micro_ros_agent) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[88.204724] (-) TimerEvent: {}
+[88.300228] (micro_ros_agent) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[88.301320] (micro_ros_agent) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[88.304798] (-) TimerEvent: {}
+[88.305145] (micro_ros_agent) StdoutLine: {'line': b'-- Configuring done (0.2s)\n'}
+[88.311366] (micro_ros_agent) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[88.311763] (micro_ros_agent) StdoutLine: {'line': b'-- Build files have been written to: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/agent/src/xrceagent-build\n'}
+[88.329370] (micro_ros_agent) StdoutLine: {'line': b"[ 87%] \x1b[34m\x1b[1mPerforming build step for 'uagent'\x1b[0m\n"}
+[88.378656] (micro_ros_agent) StdoutLine: {'line': b'[  7%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/processor/Processor.cpp.o\x1b[0m\n'}
+[88.378843] (micro_ros_agent) StdoutLine: {'line': b'[  7%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/AgentInstance.cpp.o\x1b[0m\n'}
+[88.378915] (micro_ros_agent) StdoutLine: {'line': b'[  7%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/Root.cpp.o\x1b[0m\n'}
+[88.378991] (micro_ros_agent) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/Agent.cpp.o\x1b[0m\n'}
+[88.379045] (micro_ros_agent) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/participant/Participant.cpp.o\x1b[0m\n'}
+[88.379101] (micro_ros_agent) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/topic/Topic.cpp.o\x1b[0m\n'}
+[88.379210] (micro_ros_agent) StdoutLine: {'line': b'[ 19%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/subscriber/Subscriber.cpp.o\x1b[0m\n'}
+[88.379300] (micro_ros_agent) StdoutLine: {'line': b'[ 19%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/client/ProxyClient.cpp.o\x1b[0m\n'}
+[88.379353] (micro_ros_agent) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/datawriter/DataWriter.cpp.o\x1b[0m\n'}
+[88.379541] (micro_ros_agent) StdoutLine: {'line': b'[ 23%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/publisher/Publisher.cpp.o\x1b[0m\n'}
+[88.379628] (micro_ros_agent) StdoutLine: {'line': b'[ 26%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/requester/Requester.cpp.o\x1b[0m\n'}
+[88.380005] (micro_ros_agent) StdoutLine: {'line': b'[ 30%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/MessageHeader.cpp.o\x1b[0m\n'}
+[88.380370] (micro_ros_agent) StdoutLine: {'line': b'[ 28%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/object/XRCEObject.cpp.o\x1b[0m\n'}
+[88.380580] (micro_ros_agent) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/datareader/DataReader.cpp.o\x1b[0m\n'}
+[88.380786] (micro_ros_agent) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/replier/Replier.cpp.o\x1b[0m\n'}
+[88.380872] (micro_ros_agent) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/message/InputMessage.cpp.o\x1b[0m\n'}
+[88.380960] (micro_ros_agent) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/message/OutputMessage.cpp.o\x1b[0m\n'}
+[88.381038] (micro_ros_agent) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/XRCETypes.cpp.o\x1b[0m\n'}
+[88.381473] (micro_ros_agent) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/SubMessageHeader.cpp.o\x1b[0m\n'}
+[88.381604] (micro_ros_agent) StdoutLine: {'line': b'[ 47%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/utils/ArgumentParser.cpp.o\x1b[0m\n'}
+[88.405551] (-) TimerEvent: {}
+[88.505832] (-) TimerEvent: {}
+[88.606141] (-) TimerEvent: {}
+[88.707710] (-) TimerEvent: {}
+[88.808004] (-) TimerEvent: {}
+[88.905612] (micro_ros_agent) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/Server.cpp.o\x1b[0m\n'}
+[88.908116] (-) TimerEvent: {}
+[88.923632] (micro_ros_agent) StdoutLine: {'line': b'[ 52%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/stream_framing/StreamFramingProtocol.cpp.o\x1b[0m\n'}
+[88.969535] (micro_ros_agent) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/custom/CustomAgent.cpp.o\x1b[0m\n'}
+[89.008233] (-) TimerEvent: {}
+[89.108555] (-) TimerEvent: {}
+[89.157227] (micro_ros_agent) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/udp/UDPv4AgentLinux.cpp.o\x1b[0m\n'}
+[89.208670] (-) TimerEvent: {}
+[89.308984] (-) TimerEvent: {}
+[89.398573] (micro_ros_agent) StdoutLine: {'line': b'[ 59%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/udp/UDPv6AgentLinux.cpp.o\x1b[0m\n'}
+[89.409093] (-) TimerEvent: {}
+[89.416032] (micro_ros_agent) StdoutLine: {'line': b'[ 61%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/tcp/TCPv4AgentLinux.cpp.o\x1b[0m\n'}
+[89.509204] (-) TimerEvent: {}
+[89.556443] (micro_ros_agent) StdoutLine: {'line': b'[ 64%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/tcp/TCPv6AgentLinux.cpp.o\x1b[0m\n'}
+[89.564253] (micro_ros_agent) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/SerialAgentLinux.cpp.o\x1b[0m\n'}
+[89.609317] (-) TimerEvent: {}
+[89.709627] (-) TimerEvent: {}
+[89.809935] (-) TimerEvent: {}
+[89.910251] (-) TimerEvent: {}
+[89.938454] (micro_ros_agent) StdoutLine: {'line': b'[ 69%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/TermiosAgentLinux.cpp.o\x1b[0m\n'}
+[90.010361] (-) TimerEvent: {}
+[90.110666] (-) TimerEvent: {}
+[90.214676] (-) TimerEvent: {}
+[90.314948] (-) TimerEvent: {}
+[90.415225] (-) TimerEvent: {}
+[90.515516] (-) TimerEvent: {}
+[90.615802] (-) TimerEvent: {}
+[90.716103] (-) TimerEvent: {}
+[90.816403] (-) TimerEvent: {}
+[90.916707] (-) TimerEvent: {}
+[91.017009] (-) TimerEvent: {}
+[91.117307] (-) TimerEvent: {}
+[91.219702] (-) TimerEvent: {}
+[91.319992] (-) TimerEvent: {}
+[91.420276] (-) TimerEvent: {}
+[91.520569] (-) TimerEvent: {}
+[91.539298] (micro_ros_agent) StdoutLine: {'line': b'[ 71%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/MultiSerialAgentLinux.cpp.o\x1b[0m\n'}
+[91.620689] (-) TimerEvent: {}
+[91.720977] (-) TimerEvent: {}
+[91.764602] (micro_ros_agent) StdoutLine: {'line': b'[ 73%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/MultiTermiosAgentLinux.cpp.o\x1b[0m\n'}
+[91.821550] (-) TimerEvent: {}
+[91.921814] (-) TimerEvent: {}
+[92.022085] (-) TimerEvent: {}
+[92.051462] (micro_ros_agent) StdoutLine: {'line': b'[ 76%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/PseudoTerminalAgentLinux.cpp.o\x1b[0m\n'}
+[92.069528] (micro_ros_agent) StdoutLine: {'line': b'[ 78%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/can/CanAgentLinux.cpp.o\x1b[0m\n'}
+[92.081537] (micro_ros_agent) StdoutLine: {'line': b'[ 80%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/discovery/DiscoveryServerLinux.cpp.o\x1b[0m\n'}
+[92.108256] (micro_ros_agent) StdoutLine: {'line': b'[ 83%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/discovery/DiscoveryServer.cpp.o\x1b[0m\n'}
+[92.122191] (-) TimerEvent: {}
+[92.222462] (-) TimerEvent: {}
+[92.323553] (-) TimerEvent: {}
+[92.367895] (micro_ros_agent) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/TopicPubSubType.cpp.o\x1b[0m\n'}
+[92.423660] (-) TimerEvent: {}
+[92.523934] (-) TimerEvent: {}
+[92.624551] (-) TimerEvent: {}
+[92.724852] (-) TimerEvent: {}
+[92.819533] (micro_ros_agent) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/xmlobjects/xmlobjects.cpp.o\x1b[0m\n'}
+[92.824961] (-) TimerEvent: {}
+[92.926695] (-) TimerEvent: {}
+[93.016549] (micro_ros_agent) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/fast/FastEntities.cpp.o\x1b[0m\n'}
+[93.026805] (-) TimerEvent: {}
+[93.127075] (-) TimerEvent: {}
+[93.227355] (-) TimerEvent: {}
+[93.237871] (micro_ros_agent) StdoutLine: {'line': b'[ 92%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/fast/FastMiddleware.cpp.o\x1b[0m\n'}
+[93.249496] (micro_ros_agent) StdoutLine: {'line': b'[ 95%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/fastdds/FastDDSEntities.cpp.o\x1b[0m\n'}
+[93.288544] (micro_ros_agent) StdoutLine: {'line': b'[ 97%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/fastdds/FastDDSMiddleware.cpp.o\x1b[0m\n'}
+[93.327469] (-) TimerEvent: {}
+[93.427786] (-) TimerEvent: {}
+[93.528067] (-) TimerEvent: {}
+[93.628553] (-) TimerEvent: {}
+[93.729553] (-) TimerEvent: {}
+[93.829845] (-) TimerEvent: {}
+[93.930115] (-) TimerEvent: {}
+[94.030380] (-) TimerEvent: {}
+[94.130651] (-) TimerEvent: {}
+[94.230915] (-) TimerEvent: {}
+[94.331188] (-) TimerEvent: {}
+[94.431461] (-) TimerEvent: {}
+[94.531725] (-) TimerEvent: {}
+[94.631988] (-) TimerEvent: {}
+[94.732250] (-) TimerEvent: {}
+[94.832519] (-) TimerEvent: {}
+[94.932785] (-) TimerEvent: {}
+[95.033045] (-) TimerEvent: {}
+[95.133311] (-) TimerEvent: {}
+[95.233568] (-) TimerEvent: {}
+[95.333825] (-) TimerEvent: {}
+[95.434079] (-) TimerEvent: {}
+[95.534335] (-) TimerEvent: {}
+[95.634544] (-) TimerEvent: {}
+[95.734788] (-) TimerEvent: {}
+[95.835038] (-) TimerEvent: {}
+[95.935294] (-) TimerEvent: {}
+[96.035553] (-) TimerEvent: {}
+[96.135800] (-) TimerEvent: {}
+[96.236058] (-) TimerEvent: {}
+[96.336314] (-) TimerEvent: {}
+[96.436562] (-) TimerEvent: {}
+[96.536801] (-) TimerEvent: {}
+[96.637054] (-) TimerEvent: {}
+[96.737297] (-) TimerEvent: {}
+[96.837540] (-) TimerEvent: {}
+[96.937793] (-) TimerEvent: {}
+[97.038033] (-) TimerEvent: {}
+[97.138270] (-) TimerEvent: {}
+[97.238504] (-) TimerEvent: {}
+[97.338731] (-) TimerEvent: {}
+[97.438986] (-) TimerEvent: {}
+[97.539222] (-) TimerEvent: {}
+[97.639455] (-) TimerEvent: {}
+[97.739710] (-) TimerEvent: {}
+[97.839936] (-) TimerEvent: {}
+[97.940163] (-) TimerEvent: {}
+[98.040406] (-) TimerEvent: {}
+[98.052093] (micro_ros_agent) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX shared library libmicroxrcedds_agent.so\x1b[0m\n'}
+[98.140529] (-) TimerEvent: {}
+[98.199175] (micro_ros_agent) StdoutLine: {'line': b'[100%] Built target microxrcedds_agent\n'}
+[98.222213] (micro_ros_agent) StdoutLine: {'line': b"\x1b[34m\x1b[1mNo install step for 'uagent'\x1b[0m\n"}
+[98.240628] (-) TimerEvent: {}
+[98.243104] (micro_ros_agent) StdoutLine: {'line': b"\x1b[34m\x1b[1mCompleted 'uagent'\x1b[0m\n"}
+[98.281247] (micro_ros_agent) StdoutLine: {'line': b'Built target uagent\n'}
+[98.311470] (micro_ros_agent) StdoutLine: {'line': b"[ 43%] \x1b[34m\x1b[1mPerforming install step for 'xrceagent'\x1b[0m\n"}
+[98.340742] (-) TimerEvent: {}
+[98.391724] (micro_ros_agent) StdoutLine: {'line': b'[100%] Built target microxrcedds_agent\n'}
+[98.413607] (micro_ros_agent) StdoutLine: {'line': b'\x1b[36mInstall the project...\x1b[0m\n'}
+[98.422742] (micro_ros_agent) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[98.423011] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/lib/libmicroxrcedds_agent.so.2.4.3\n'}
+[98.425925] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/lib/libmicroxrcedds_agent.so.2.4\n'}
+[98.426134] (micro_ros_agent) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/lib/libmicroxrcedds_agent.so.2.4.3" to ""\n'}
+[98.426229] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/lib/libmicroxrcedds_agent.so\n'}
+[98.426295] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent\n'}
+[98.426409] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/requester\n'}
+[98.426531] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/requester/Requester.hpp\n'}
+[98.426598] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/replier\n'}
+[98.426661] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/replier/Replier.hpp\n'}
+[98.426725] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/subscriber\n'}
+[98.426785] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/subscriber/Subscriber.hpp\n'}
+[98.426917] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/publisher\n'}
+[98.427029] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/publisher/Publisher.hpp\n'}
+[98.427093] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/AgentInstance.hpp\n'}
+[98.427154] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/Agent.hpp\n'}
+[98.427213] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/datareader\n'}
+[98.427272] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/datareader/DataReader.hpp\n'}
+[98.427331] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/topic\n'}
+[98.427408] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/topic/Topic.hpp\n'}
+[98.427467] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/reader\n'}
+[98.427534] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/reader/Reader.hpp\n'}
+[98.427630] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/scheduler\n'}
+[98.427695] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/scheduler/PacketScheduler.hpp\n'}
+[98.427758] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/scheduler/Scheduler.hpp\n'}
+[98.427816] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/processor\n'}
+[98.427874] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/processor/Processor.hpp\n'}
+[98.427970] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/participant\n'}
+[98.428036] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/participant/Participant.hpp\n'}
+[98.428097] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/p2p\n'}
+[98.428157] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/p2p/InternalClientManager.hpp\n'}
+[98.428214] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/p2p/InternalClient.hpp\n'}
+[98.428313] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport\n'}
+[98.428376] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/util\n'}
+[98.428434] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/util/InterfaceLinux.hpp\n'}
+[98.428502] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/util/InterfaceWindows.hpp\n'}
+[98.428555] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/can\n'}
+[98.428682] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/can/CanAgentLinux.hpp\n'}
+[98.428741] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/udp\n'}
+[98.428799] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/udp/UDPv4AgentWindows.hpp\n'}
+[98.428855] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/udp/UDPv6AgentLinux.hpp\n'}
+[98.428972] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/udp/UDPv6AgentWindows.hpp\n'}
+[98.429049] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/udp/UDPv4AgentLinux.hpp\n'}
+[98.429109] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/serial\n'}
+[98.429166] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/serial/MultiSerialAgentLinux.hpp\n'}
+[98.429227] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/serial/MultiTermiosAgentLinux.hpp\n'}
+[98.429284] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/serial/baud_rate_table_linux.h\n'}
+[98.429342] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/serial/PseudoTerminalAgentLinux.hpp\n'}
+[98.429400] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/serial/TermiosAgentLinux.hpp\n'}
+[98.429457] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/serial/SerialAgentLinux.hpp\n'}
+[98.429518] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/SessionManager.hpp\n'}
+[98.429577] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/stream_framing\n'}
+[98.429634] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/stream_framing/StreamFramingProtocol.hpp\n'}
+[98.429692] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/discovery\n'}
+[98.429771] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/discovery/DiscoveryServer.hpp\n'}
+[98.429879] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/discovery/DiscoveryServerLinux.hpp\n'}
+[98.429942] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/discovery/DiscoveryServerWindows.hpp\n'}
+[98.430002] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/TransportRc.hpp\n'}
+[98.430061] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/p2p\n'}
+[98.430123] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/p2p/AgentDiscovererLinux.hpp\n'}
+[98.430182] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/p2p/AgentDiscoverer.hpp\n'}
+[98.430241] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/Server.hpp\n'}
+[98.430300] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/custom\n'}
+[98.430392] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/custom/CustomAgent.hpp\n'}
+[98.430453] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/endpoint\n'}
+[98.430517] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/endpoint/SerialEndPoint.hpp\n'}
+[98.430575] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/endpoint/CanEndPoint.hpp\n'}
+[98.430634] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/endpoint/IPv4EndPoint.hpp\n'}
+[98.430689] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/endpoint/MultiSerialEndPoint.hpp\n'}
+[98.430744] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/endpoint/CustomEndPoint.hpp\n'}
+[98.430822] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/endpoint/IPv6EndPoint.hpp\n'}
+[98.430880] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/tcp\n'}
+[98.430951] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPv6AgentWindows.hpp\n'}
+[98.431011] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPv4AgentLinux.hpp\n'}
+[98.431069] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPServerBase.hpp\n'}
+[98.431126] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPv4AgentWindows.hpp\n'}
+[98.431184] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPv6AgentLinux.hpp\n'}
+[98.431240] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPConnection.hpp\n'}
+[98.431298] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/types\n'}
+[98.431355] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/types/XRCETypes.hpp\n'}
+[98.431412] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/types/TopicPubSubType.hpp\n'}
+[98.431519] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/types/MessageHeader.hpp\n'}
+[98.431581] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/types/Optional.hpp\n'}
+[98.431640] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/types/SubMessageHeader.hpp\n'}
+[98.431697] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/message\n'}
+[98.431775] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/message/InputMessage.hpp\n'}
+[98.431835] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/message/Packet.hpp\n'}
+[98.431892] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/message/OutputMessage.hpp\n'}
+[98.431949] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/utils\n'}
+[98.432006] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/utils/TokenBucket.hpp\n'}
+[98.432063] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/utils/Conversion.hpp\n'}
+[98.432120] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/utils/SeqNum.hpp\n'}
+[98.432179] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/utils/ArgumentParser.hpp\n'}
+[98.432238] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/utils/Time.hpp\n'}
+[98.432341] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/utils/SharedMutexPriority.hpp\n'}
+[98.432403] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/utils/SharedMutex.hpp\n'}
+[98.432463] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/utils/Color.hpp\n'}
+[98.432529] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/utils/Functions.hpp\n'}
+[98.432585] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/datawriter\n'}
+[98.432644] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/datawriter/DataWriter.hpp\n'}
+[98.432728] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/Root.hpp\n'}
+[98.432787] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/object\n'}
+[98.432848] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/object/XRCEObject.hpp\n'}
+[98.432908] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/client\n'}
+[98.432966] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/client/ProxyClient.hpp\n'}
+[98.433053] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/client/session\n'}
+[98.433112] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/client/session/SessionInfo.hpp\n'}
+[98.433176] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/client/session/stream\n'}
+[98.433266] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/client/session/stream/InputStream.hpp\n'}
+[98.433326] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/client/session/stream/OutputStream.hpp\n'}
+[98.433387] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/client/session/Session.hpp\n'}
+[98.433446] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/middleware\n'}
+[98.433511] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/middleware/Middleware.hpp\n'}
+[98.433570] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/middleware/ced\n'}
+[98.433630] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/middleware/ced/CedMiddleware.hpp\n'}
+[98.433689] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/middleware/ced/CedEntities.hpp\n'}
+[98.433749] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/middleware/fast\n'}
+[98.433809] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/middleware/fast/FastMiddleware.hpp\n'}
+[98.433907] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/middleware/fast/FastEntities.hpp\n'}
+[98.433968] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/middleware/utils\n'}
+[98.434021] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/middleware/utils/Callbacks.hpp\n'}
+[98.434080] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/middleware/fastdds\n'}
+[98.434138] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/middleware/fastdds/FastDDSMiddleware.hpp\n'}
+[98.434197] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/middleware/fastdds/FastDDSEntities.hpp\n'}
+[98.434256] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/logger\n'}
+[98.434314] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/logger/Logger.hpp\n'}
+[98.434364] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/visibility.hpp\n'}
+[98.434446] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/share/microxrcedds_agent/cmake/microxrcedds_agentTargets.cmake\n'}
+[98.434509] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/share/microxrcedds_agent/cmake/microxrcedds_agentTargets-release.cmake\n'}
+[98.434563] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/uxr/agent/config.hpp\n'}
+[98.434649] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/share/microxrcedds_agent/LICENSE\n'}
+[98.434702] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/share/microxrcedds_agent/cmake/microxrcedds_agentConfig.cmake\n'}
+[98.434754] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/share/microxrcedds_agent/cmake/microxrcedds_agentConfigVersion.cmake\n'}
+[98.434804] (micro_ros_agent) StdoutLine: {'line': b'-- Up-to-date: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent\n'}
+[98.434855] (micro_ros_agent) StdoutLine: {'line': b'-- Up-to-date: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/lib\n'}
+[98.434905] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/lib/libspdlog.a\n'}
+[98.435651] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/lib/cmake\n'}
+[98.435708] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/lib/cmake/spdlog\n'}
+[98.435764] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/lib/cmake/spdlog/spdlogConfig.cmake\n'}
+[98.435820] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/lib/cmake/spdlog/spdlogConfigVersion.cmake\n'}
+[98.435886] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/lib/cmake/spdlog/spdlogConfigTargets.cmake\n'}
+[98.435933] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/lib/cmake/spdlog/spdlogConfigTargets-release.cmake\n'}
+[98.435996] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/lib/pkgconfig\n'}
+[98.436045] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/lib/pkgconfig/spdlog.pc\n'}
+[98.436111] (micro_ros_agent) StdoutLine: {'line': b'-- Up-to-date: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include\n'}
+[98.436158] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog\n'}
+[98.436203] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/sinks\n'}
+[98.436267] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/sinks/qt_sinks.h\n'}
+[98.436315] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/sinks/systemd_sink.h\n'}
+[98.436361] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/sinks/sink-inl.h\n'}
+[98.436426] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/sinks/basic_file_sink.h\n'}
+[98.436475] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/sinks/syslog_sink.h\n'}
+[98.436528] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/sinks/stdout_color_sinks-inl.h\n'}
+[98.436596] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/sinks/ringbuffer_sink.h\n'}
+[98.436645] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/sinks/hourly_file_sink.h\n'}
+[98.436691] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/sinks/android_sink.h\n'}
+[98.436757] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/sinks/ansicolor_sink.h\n'}
+[98.436803] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/sinks/sink.h\n'}
+[98.436850] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/sinks/ansicolor_sink-inl.h\n'}
+[98.436917] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/sinks/ostream_sink.h\n'}
+[98.436963] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/sinks/base_sink-inl.h\n'}
+[98.437008] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/sinks/base_sink.h\n'}
+[98.437071] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/sinks/wincolor_sink-inl.h\n'}
+[98.437129] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/sinks/stdout_sinks-inl.h\n'}
+[98.437174] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/sinks/rotating_file_sink-inl.h\n'}
+[98.437238] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/sinks/stdout_color_sinks.h\n'}
+[98.437288] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/sinks/rotating_file_sink.h\n'}
+[98.437352] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/sinks/tcp_sink.h\n'}
+[98.437401] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/sinks/msvc_sink.h\n'}
+[98.437465] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/sinks/stdout_sinks.h\n'}
+[98.437530] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/sinks/wincolor_sink.h\n'}
+[98.437608] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/sinks/mongo_sink.h\n'}
+[98.437656] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/sinks/dup_filter_sink.h\n'}
+[98.437714] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/sinks/basic_file_sink-inl.h\n'}
+[98.437768] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/sinks/win_eventlog_sink.h\n'}
+[98.437814] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/sinks/null_sink.h\n'}
+[98.437876] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/sinks/daily_file_sink.h\n'}
+[98.437924] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/sinks/dist_sink.h\n'}
+[98.437977] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/version.h\n'}
+[98.438017] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/async.h\n'}
+[98.438071] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/logger.h\n'}
+[98.438110] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/pattern_formatter.h\n'}
+[98.438160] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/cfg\n'}
+[98.438211] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/cfg/helpers-inl.h\n'}
+[98.438252] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/cfg/env.h\n'}
+[98.438307] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/cfg/argv.h\n'}
+[98.438345] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/cfg/helpers.h\n'}
+[98.438384] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/async_logger.h\n'}
+[98.438440] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/fwd.h\n'}
+[98.438481] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/async_logger-inl.h\n'}
+[98.438523] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/fmt\n'}
+[98.438578] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/fmt/bundled\n'}
+[98.438616] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/fmt/bundled/ostream.h\n'}
+[98.438655] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/fmt/bundled/compile.h\n'}
+[98.438708] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/fmt/bundled/args.h\n'}
+[98.438746] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/fmt/bundled/format.h\n'}
+[98.438791] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/fmt/bundled/format-inl.h\n'}
+[98.438854] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/fmt/bundled/color.h\n'}
+[98.438910] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/fmt/bundled/xchar.h\n'}
+[98.438960] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/fmt/bundled/ranges.h\n'}
+[98.439013] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/fmt/bundled/core.h\n'}
+[98.439111] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/fmt/bundled/locale.h\n'}
+[98.439158] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/fmt/bundled/os.h\n'}
+[98.439211] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/fmt/bundled/printf.h\n'}
+[98.439267] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/fmt/bundled/chrono.h\n'}
+[98.439335] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/fmt/compile.h\n'}
+[98.439381] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/fmt/bin_to_hex.h\n'}
+[98.439428] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/fmt/xchar.h\n'}
+[98.439474] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/fmt/ostr.h\n'}
+[98.439527] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/fmt/fmt.h\n'}
+[98.439575] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/fmt/chrono.h\n'}
+[98.439622] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/logger-inl.h\n'}
+[98.439671] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/details\n'}
+[98.439719] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/details/tcp_client.h\n'}
+[98.439769] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/details/synchronous_factory.h\n'}
+[98.439808] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/details/backtracer-inl.h\n'}
+[98.439847] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/details/thread_pool.h\n'}
+[98.439886] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/details/file_helper.h\n'}
+[98.439929] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/details/periodic_worker.h\n'}
+[98.439959] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/details/fmt_helper.h\n'}
+[98.440003] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/details/thread_pool-inl.h\n'}
+[98.440034] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/details/registry-inl.h\n'}
+[98.440069] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/details/null_mutex.h\n'}
+[98.440107] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/details/file_helper-inl.h\n'}
+[98.440145] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/details/console_globals.h\n'}
+[98.440181] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/details/circular_q.h\n'}
+[98.440219] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/details/periodic_worker-inl.h\n'}
+[98.440264] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/details/registry.h\n'}
+[98.440294] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/details/log_msg_buffer-inl.h\n'}
+[98.440337] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/details/log_msg_buffer.h\n'}
+[98.440368] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/details/log_msg.h\n'}
+[98.440409] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/details/os.h\n'}
+[98.440441] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/details/tcp_client-windows.h\n'}
+[98.440484] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/details/backtracer.h\n'}
+[98.440518] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/details/os-inl.h\n'}
+[98.440557] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/details/windows_include.h\n'}
+[98.440595] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/details/mpmc_blocking_q.h\n'}
+[98.440635] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/details/log_msg-inl.h\n'}
+[98.440670] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/common.h\n'}
+[98.440708] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/pattern_formatter-inl.h\n'}
+[98.440739] (-) TimerEvent: {}
+[98.440796] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/tweakme.h\n'}
+[98.440835] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/common-inl.h\n'}
+[98.440880] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/spdlog.h\n'}
+[98.440918] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/stopwatch.h\n'}
+[98.440956] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/formatter.h\n'}
+[98.440984] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/include/spdlog/spdlog-inl.h\n'}
+[98.460479] (micro_ros_agent) StdoutLine: {'line': b"[ 50%] \x1b[34m\x1b[1mCompleted 'xrceagent'\x1b[0m\n"}
+[98.493654] (micro_ros_agent) StdoutLine: {'line': b'[ 50%] Built target xrceagent\n'}
+[98.516098] (micro_ros_agent) StdoutLine: {'line': b"[ 56%] \x1b[34m\x1b[1mCreating directories for 'micro_ros_agent'\x1b[0m\n"}
+[98.540912] (-) TimerEvent: {}
+[98.543981] (micro_ros_agent) StdoutLine: {'line': b"[ 62%] \x1b[34m\x1b[1mNo download step for 'micro_ros_agent'\x1b[0m\n"}
+[98.573993] (micro_ros_agent) StdoutLine: {'line': b"[ 68%] \x1b[34m\x1b[1mNo update step for 'micro_ros_agent'\x1b[0m\n"}
+[98.601570] (micro_ros_agent) StdoutLine: {'line': b"[ 75%] \x1b[34m\x1b[1mNo patch step for 'micro_ros_agent'\x1b[0m\n"}
+[98.626652] (micro_ros_agent) StdoutLine: {'line': b"[ 81%] \x1b[34m\x1b[1mPerforming configure step for 'micro_ros_agent'\x1b[0m\n"}
+[98.635985] (micro_ros_agent) StdoutLine: {'line': b'loading initial cache file /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent/micro_ros_agent-prefix/tmp/micro_ros_agent-cache-.cmake\n'}
+[98.641026] (-) TimerEvent: {}
+[98.646307] (micro_ros_agent) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[98.741141] (-) TimerEvent: {}
+[98.787543] (micro_ros_agent) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[98.841224] (-) TimerEvent: {}
+[98.941538] (-) TimerEvent: {}
+[98.956178] (micro_ros_agent) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  \n'}
+[98.959916] (micro_ros_agent) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[99.041626] (-) TimerEvent: {}
+[99.060171] (micro_ros_agent) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[99.060742] (micro_ros_agent) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[99.067407] (micro_ros_agent) StdoutLine: {'line': b'-- Found rosidl_cmake: 4.6.7 (/opt/ros/jazzy/share/rosidl_cmake/cmake)\n'}
+[99.070021] (micro_ros_agent) StdoutLine: {'line': b'-- Found rosidl_adapter: 4.6.7 (/opt/ros/jazzy/share/rosidl_adapter/cmake)\n'}
+[99.084573] (micro_ros_agent) StdoutLine: {'line': b'-- Found fastrtps_cmake_module: 3.6.3 (/opt/ros/jazzy/share/fastrtps_cmake_module/cmake)\n'}
+[99.089802] (micro_ros_agent) StdoutLine: {'line': b'-- Found rmw_dds_common: 3.1.1 (/opt/ros/jazzy/share/rmw_dds_common/cmake)\n'}
+[99.138515] (micro_ros_agent) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[99.141679] (-) TimerEvent: {}
+[99.151269] (micro_ros_agent) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[99.158281] (micro_ros_agent) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[99.174700] (micro_ros_agent) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[99.193077] (micro_ros_agent) StdoutLine: {'line': b'-- Found rmw_fastrtps_shared_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_shared_cpp/cmake)\n'}
+[99.214985] (micro_ros_agent) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") \n'}
+[99.217220] (micro_ros_agent) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[99.220003] (micro_ros_agent) StdoutLine: {'line': b'-- Found ament_cmake_gtest: 2.5.6 (/opt/ros/jazzy/share/ament_cmake_gtest/cmake)\n'}
+[99.222298] (micro_ros_agent) StdoutLine: {'line': b'-- Found micro_ros_msgs: 1.0.0 (/opt/ros/jazzy/share/micro_ros_msgs/cmake)\n'}
+[99.241748] (-) TimerEvent: {}
+[99.279855] (micro_ros_agent) StdoutLine: {'line': b'-- Configuring done (0.6s)\n'}
+[99.284193] (micro_ros_agent) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[99.286161] (micro_ros_agent) StdoutLine: {'line': b'-- Build files have been written to: /home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent\n'}
+[99.303610] (micro_ros_agent) StdoutLine: {'line': b"[ 87%] \x1b[34m\x1b[1mPerforming build step for 'micro_ros_agent'\x1b[0m\n"}
+[99.341905] (-) TimerEvent: {}
+[99.343496] (micro_ros_agent) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_agent.dir/src/agent/graph_manager/graph_manager.cpp.o\x1b[0m\n'}
+[99.343853] (micro_ros_agent) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_agent.dir/src/main.cpp.o\x1b[0m\n'}
+[99.344068] (micro_ros_agent) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_agent.dir/src/agent/graph_manager/graph_typesupport.cpp.o\x1b[0m\n'}
+[99.345378] (micro_ros_agent) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_agent.dir/src/agent/Agent.cpp.o\x1b[0m\n'}
+[99.345963] (micro_ros_agent) StdoutLine: {'line': b'[ 83%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_agent.dir/src/agent/utils/demangle.cpp.o\x1b[0m\n'}
+[99.442075] (-) TimerEvent: {}
+[99.542314] (-) TimerEvent: {}
+[99.642694] (-) TimerEvent: {}
+[99.743052] (-) TimerEvent: {}
+[99.843433] (-) TimerEvent: {}
+[99.943844] (-) TimerEvent: {}
+[100.044208] (-) TimerEvent: {}
+[100.144566] (-) TimerEvent: {}
+[100.244900] (-) TimerEvent: {}
+[100.345260] (-) TimerEvent: {}
+[100.445614] (-) TimerEvent: {}
+[100.545870] (-) TimerEvent: {}
+[100.646223] (-) TimerEvent: {}
+[100.746495] (-) TimerEvent: {}
+[100.846840] (-) TimerEvent: {}
+[100.947127] (-) TimerEvent: {}
+[101.047464] (-) TimerEvent: {}
+[101.147806] (-) TimerEvent: {}
+[101.248005] (-) TimerEvent: {}
+[101.318916] (micro_ros_agent) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable micro_ros_agent\x1b[0m\n'}
+[101.348130] (-) TimerEvent: {}
+[101.448520] (-) TimerEvent: {}
+[101.504780] (micro_ros_agent) StdoutLine: {'line': b'[100%] Built target micro_ros_agent\n'}
+[101.526635] (micro_ros_agent) StdoutLine: {'line': b"\x1b[34m\x1b[1mNo install step for 'micro_ros_agent'\x1b[0m\n"}
+[101.548625] (-) TimerEvent: {}
+[101.554690] (micro_ros_agent) StdoutLine: {'line': b"\x1b[34m\x1b[1mCompleted 'micro_ros_agent'\x1b[0m\n"}
+[101.586821] (micro_ros_agent) StdoutLine: {'line': b'Built target micro_ros_agent\n'}
+[101.598514] (micro_ros_agent) CommandEnded: {'returncode': 0}
+[101.599224] (micro_ros_agent) JobProgress: {'identifier': 'micro_ros_agent', 'progress': 'install'}
+[101.608656] (micro_ros_agent) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent'], 'cwd': '/home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'raul', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/raul', 'OLDPWD': '/home/raul/robot_pid_exam/ros2/micro_ros_ws/src/micro-ROS-Agent', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '2248', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'raul', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'raul', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/raul-Dell-G15-5530:@/tmp/.ICE-unix/2059,unix/raul-Dell-G15-5530:/tmp/.ICE-unix/2059', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/9505c056_8ada_48a8_ae5f_fb3e436b93c0', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.96', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/raul/robot_pid_exam/ros2/micro_ros_ws/build/micro_ros_agent', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/home/raul/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[101.617261] (micro_ros_agent) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[101.617498] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/share/ament_index/resource_index/package_run_dependencies/micro_ros_agent\n'}
+[101.617621] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/share/ament_index/resource_index/parent_prefix_path/micro_ros_agent\n'}
+[101.617857] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/share/micro_ros_agent/environment/ament_prefix_path.sh\n'}
+[101.618050] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/share/micro_ros_agent/environment/ament_prefix_path.dsv\n'}
+[101.618189] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/share/micro_ros_agent/environment/path.sh\n'}
+[101.618335] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/share/micro_ros_agent/environment/path.dsv\n'}
+[101.618486] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/share/micro_ros_agent/local_setup.bash\n'}
+[101.618610] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/share/micro_ros_agent/local_setup.sh\n'}
+[101.618750] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/share/micro_ros_agent/local_setup.zsh\n'}
+[101.618859] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/share/micro_ros_agent/local_setup.dsv\n'}
+[101.618965] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/share/micro_ros_agent/package.dsv\n'}
+[101.619071] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/share/ament_index/resource_index/packages/micro_ros_agent\n'}
+[101.619175] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/share/micro_ros_agent/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[101.619284] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/share/micro_ros_agent/cmake/micro_ros_agentConfig.cmake\n'}
+[101.619389] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/share/micro_ros_agent/cmake/micro_ros_agentConfig-version.cmake\n'}
+[101.619500] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/share/micro_ros_agent/package.xml\n'}
+[101.619605] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/lib/micro_ros_agent/micro_ros_agent\n'}
+[101.619893] (micro_ros_agent) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/lib/micro_ros_agent/micro_ros_agent" to ""\n'}
+[101.620056] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/share/micro_ros_agent/launch\n'}
+[101.620174] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/raul/robot_pid_exam/ros2/micro_ros_ws/install/micro_ros_agent/share/micro_ros_agent/launch/micro_ros_agent_launch.py\n'}
+[101.621398] (micro_ros_agent) CommandEnded: {'returncode': 0}
+[101.636184] (micro_ros_agent) JobEnded: {'identifier': 'micro_ros_agent', 'rc': 0}
+[101.636583] (-) EventReactorShutdown: {}
